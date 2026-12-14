@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ClaimKit is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://claimkit.co/
+ClaimKit provides AI‑assisted R&D tax credit services for innovative companies, automating claim preparation and filing with expert review. Backed by Y Combinator, the platform offers a credit calculator, automated documentation, and a specialist team to maximize federal and state credits, serving US, Australian and UK businesses.
+
+**Areas:** R&D Tax Credits · Tech Company Finance · Y Combinator
+
+## ClaimKit on APIs.io
+
+Everything profiled for ClaimKit is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/claimkit/](https://apis.io/providers/claimkit/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [ClaimKit Admin API](https://apis.io/apis/claimkit/claimkit-admin-api/) — The admin API from ClaimKit, for admin.
+- [ClaimKit Asana API](https://apis.io/apis/claimkit/claimkit-asana-api/) — The asana API from ClaimKit, for asana.
+- [ClaimKit Au Rd Apportionment API](https://apis.io/apis/claimkit/claimkit-au-rd-apportionment-api/) — The au-rd-apportionment API from ClaimKit, for au-rd-apportionment.
+- [ClaimKit Au Rd Tracking API](https://apis.io/apis/claimkit/claimkit-au-rd-tracking-api/) — The au-rd-tracking API from ClaimKit, for au-rd-tracking.
+- [ClaimKit Auth API](https://apis.io/apis/claimkit/claimkit-auth-api/) — The auth API from ClaimKit, for auth.
+- [ClaimKit Bitbucket API](https://apis.io/apis/claimkit/claimkit-bitbucket-api/) — The bitbucket API from ClaimKit, for bitbucket.
+- [ClaimKit Claim Types API](https://apis.io/apis/claimkit/claimkit-claim-types-api/) — The claim-types API from ClaimKit, for claim-types.
+- [ClaimKit ClaimKit API](https://apis.io/apis/claimkit/claimkit-claimkit-api-api/) — The ClaimKit API API from ClaimKit, for claimkit api.
+- [ClaimKit Claims API](https://apis.io/apis/claimkit/claimkit-claims-api/) — The claims API from ClaimKit, for claims.
+- [ClaimKit Companies API](https://apis.io/apis/claimkit/claimkit-companies-api/) — The companies API from ClaimKit, for companies.
+- [ClaimKit Expenditures API](https://apis.io/apis/claimkit/claimkit-expenditures-api/) — The expenditures API from ClaimKit, for expenditures.
+- [ClaimKit Files API](https://apis.io/apis/claimkit/claimkit-files-api/) — The files API from ClaimKit, for files.
+- [ClaimKit Health API](https://apis.io/apis/claimkit/claimkit-health-api/) — The Health API from ClaimKit, for health.
+- [ClaimKit Leads API](https://apis.io/apis/claimkit/claimkit-leads-api/) — The leads API from ClaimKit, for leads.
+- [ClaimKit Notifications API](https://apis.io/apis/claimkit/claimkit-notifications-api/) — The notifications API from ClaimKit, for notifications.
+- [ClaimKit Rd Schedule API](https://apis.io/apis/claimkit/claimkit-rd-schedule-api/) — The rd-schedule API from ClaimKit, for rd-schedule.
+- [ClaimKit Webhooks API](https://apis.io/apis/claimkit/claimkit-webhooks-api/) — The webhooks API from ClaimKit, for webhooks.
+- [ClaimKit Workspaces API](https://apis.io/apis/claimkit/claimkit-workspaces-api/) — The workspaces API from ClaimKit, for workspaces.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ClaimKit Agentic Access](https://apis.io/agentic-access/claimkit/claimkit-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ActivityMapDiscoveryStatusResponse](https://apis.io/schemas/claimkit/claimkit-activity-map-discovery-status-response/)
+- [ActivityMapRunReportResponse](https://apis.io/schemas/claimkit/claimkit-activity-map-run-report-response/)
+- [ClaimDetailResponse](https://apis.io/schemas/claimkit/claimkit-claim-detail-response/)
+- [ItemResponse](https://apis.io/schemas/claimkit/claimkit-item-response/)
+- [MonthlyReportResponse](https://apis.io/schemas/claimkit/claimkit-monthly-report-response/)
+- [QueryResponse](https://apis.io/schemas/claimkit/claimkit-query-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Claimkit Context](https://apis.io/jsonld/claimkit/claimkit-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ClaimKit API Rules](https://apis.io/rules/claimkit/claimkit-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ClaimKit Domain Security](https://apis.io/security/claimkit/claimkit-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://claimkit.co/)
+- [Support](https://claimkit.co/help)
+- [Blog](https://claimkit.co/en-us/blog)
+- [Terms of service](https://claimkit.co/terms)
+- [Privacy policy](https://claimkit.co/privacy)
+
+## API Evangelist rating
+
+**Kin Score 36.8** — thin · rubric 0.35.0 · scored 2026-12-14
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 60.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.0 |
+| Access clarity | 27.7 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/claimkit/](https://apis.io/providers/claimkit/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ClaimKit: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/claimkit/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
